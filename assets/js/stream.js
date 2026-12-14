@@ -110,6 +110,11 @@ const setBillboard = (id) => {
     image.classList.remove('swap');
     void image.offsetWidth;
     image.classList.add('swap');
+    const art = $('#bbArt');
+    $('#bbArtImage').src = featured.image;
+    art.classList.remove('swap');
+    void art.offsetWidth;
+    art.classList.add('swap');
     $('#bbTitle').textContent = featured.short || featured.name;
     $('#bbKicker').textContent = featured.type.toUpperCase();
     $('#bbDesc').textContent = featured.description;
@@ -172,3 +177,38 @@ const onScroll = () => nav.classList.toggle('solid', window.scrollY > 40);
 window.addEventListener('scroll', onScroll, { passive: true });
 window.addEventListener('resize', () => rowsEl.querySelectorAll('.row').forEach(updateArrows));
 onScroll();
+
+/* ---------- Accessibility controls ---------- */
+const root = document.documentElement;
+const a11yPanel = $('#a11yPanel');
+const a11yToggle = $('#a11yToggle');
+const sizes = [100, 112, 125, 140];
+let a11y = { size: 0, contrast: false, motion: false, spacing: false, links: false };
+try { a11y = { ...a11y, ...JSON.parse(localStorage.getItem('sm-a11y') || '{}') }; } catch (err) { /* storage unavailable */ }
+const applyA11y = () => {
+    ['contrast', 'motion', 'spacing', 'links'].forEach((key) => {
+        root.classList.toggle(`a11y-${key}`, Boolean(a11y[key]));
+        document.querySelector(`[data-a11y="${key}"]`).setAttribute('aria-pressed', String(Boolean(a11y[key])));
+    });
+    a11y.size = Math.min(Math.max(Number(a11y.size) || 0, 0), sizes.length - 1);
+    document.body.style.zoom = a11y.size ? String(sizes[a11y.size] / 100) : '';
+    $('#a11ySize').textContent = `${sizes[a11y.size]}%`;
+    $('#a11ySmaller').disabled = a11y.size === 0;
+    $('#a11yLarger').disabled = a11y.size === sizes.length - 1;
+    try { localStorage.setItem('sm-a11y', JSON.stringify(a11y)); } catch (err) { /* storage unavailable */ }
+    window.dispatchEvent(new Event('resize'));
+};
+const setPanel = (open) => {
+    a11yPanel.hidden = !open;
+    a11yToggle.setAttribute('aria-expanded', String(open));
+    if (open) $('#a11yClose').focus();
+};
+a11yToggle.addEventListener('click', () => setPanel(a11yPanel.hidden));
+$('#a11yClose').addEventListener('click', () => { setPanel(false); a11yToggle.focus(); });
+document.querySelectorAll('[data-a11y]').forEach((button) => button.addEventListener('click', () => { a11y[button.dataset.a11y] = !a11y[button.dataset.a11y]; applyA11y(); }));
+$('#a11ySmaller').addEventListener('click', () => { a11y.size -= 1; applyA11y(); });
+$('#a11yLarger').addEventListener('click', () => { a11y.size += 1; applyA11y(); });
+$('#a11yReset').addEventListener('click', () => { a11y = { size: 0, contrast: false, motion: false, spacing: false, links: false }; applyA11y(); });
+document.addEventListener('keydown', (event) => { if (event.key === 'Escape' && !a11yPanel.hidden) { setPanel(false); a11yToggle.focus(); } });
+document.addEventListener('click', (event) => { if (!a11yPanel.hidden && !a11yPanel.contains(event.target) && !a11yToggle.contains(event.target)) setPanel(false); });
+applyA11y();

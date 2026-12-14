@@ -17,7 +17,7 @@
         href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.css">
-    <link rel="stylesheet" href="assets/css/stream.css">
+    <link rel="stylesheet" href="assets/css/stream.css?v=5">
 </head>
 
 <body class="gate-open">
@@ -32,7 +32,7 @@
 
     <!-- Viewer picker -->
     <section class="gate" id="gate" aria-labelledby="gateTitle">
-        <p class="gate-brand">SHAHWAIZ<span class="accent">.AI</span></p>
+        <p class="gate-brand">SHAHWAIZ <span class="accent">MEMON</span></p>
         <h1 id="gateTitle">Who's browsing?</h1>
         <p class="gate-copy">Pick a view and I'll put the most relevant work first. You can switch at any time.</p>
         <div class="gate-grid">
@@ -53,15 +53,31 @@
 
     <header class="nav" id="nav">
         <a class="brand" href="#top" aria-label="Shahwaiz Memon home"><span class="brand-mark">SM</span><span
-                class="brand-word">SHAHWAIZ<span class="accent">.AI</span></span></a>
+                class="brand-word">SHAHWAIZ <span class="accent">MEMON</span></span></a>
         <nav class="nav-links" aria-label="Primary navigation">
             <a href="#top">Home</a><a href="#rows">Projects</a><a href="#row-journey">Journey</a><a
                 href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a>
         </nav>
+        <button type="button" class="a11y-toggle" id="a11yToggle" aria-expanded="false" aria-controls="a11yPanel"
+            aria-label="Accessibility options"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="15" fill="currentColor"/><circle cx="16" cy="8.2" r="2.6" fill="#0b0b0d"/><path d="M7.5 12.2c5.6 1.5 11.4 1.5 17 0M16 13.4v6.2M16 19.6l-4.2 6.6M16 19.6l4.2 6.6" fill="none" stroke="#0b0b0d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
         <button type="button" class="view-switch" id="viewSwitch" aria-label="Switch view"><span class="viewer-tile mini"
                 id="viewIcon"><i class="bi bi-person-fill"></i></span><span id="viewName">View</span><i
                 class="bi bi-caret-down-fill"></i></button>
     </header>
+
+    <div class="a11y-panel" id="a11yPanel" role="dialog" aria-label="Accessibility options" hidden>
+        <div class="a11y-head"><h2>Accessibility</h2><button type="button" id="a11yClose" aria-label="Close accessibility options"><i class="bi bi-x-lg"></i></button></div>
+        <div class="a11y-row"><span>Text size</span>
+            <div class="a11y-size"><button type="button" id="a11ySmaller" aria-label="Smaller text">A-</button><output
+                    id="a11ySize" aria-live="polite">100%</output><button type="button" id="a11yLarger"
+                    aria-label="Larger text">A+</button></div>
+        </div>
+        <button type="button" class="a11y-opt" data-a11y="contrast" aria-pressed="false"><span>High contrast</span><i></i></button>
+        <button type="button" class="a11y-opt" data-a11y="motion" aria-pressed="false"><span>Reduce motion</span><i></i></button>
+        <button type="button" class="a11y-opt" data-a11y="spacing" aria-pressed="false"><span>Easier reading spacing</span><i></i></button>
+        <button type="button" class="a11y-opt" data-a11y="links" aria-pressed="false"><span>Underline links and buttons</span><i></i></button>
+        <button type="button" class="a11y-reset" id="a11yReset">Reset to default</button>
+    </div>
 
     <main id="top">
         <!-- Billboard -->
@@ -156,7 +172,7 @@
         </section>
     </main>
 
-    <footer class="footer"><span>SHAHWAIZ<span class="accent">.AI</span> © 2026</span><span>Victoria, BC</span><a
+    <footer class="footer"><span>SHAHWAIZ <span class="accent">MEMON</span> © 2026</span><span>Victoria, BC</span><a
             href="#top">Back to top <i class="bi bi-arrow-up"></i></a></footer>
 
     <dialog class="detail" id="detail" aria-labelledby="detailTitle">
@@ -175,7 +191,7 @@
         </div>
     </dialog>
 
-    <script src="assets/js/stream.js"></script>
+    <script src="assets/js/stream.js?v=5"></script>
 </body>
 
 </html>
