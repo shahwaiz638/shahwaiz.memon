@@ -5,11 +5,11 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description"
-        content="Portfolio of Shahwaiz Memon, a published machine learning researcher working across agentic AI, model efficiency, ML systems, cybersecurity, IoT security, and intelligent connected systems.">
-    <meta property="og:title" content="Building Efficient, Reliable & Secure AI Systems">
+        content="Portfolio of Shahwaiz Memon, a software engineer and M.Eng. student at the University of Victoria building user-focused applications, embedded and IoT systems, and efficient, secure AI.">
+    <meta property="og:title" content="Shahwaiz Memon | Now showing: software, AI and secure systems">
     <meta property="og:description"
-        content="Research and engineering across multimodal AI, agentic systems, model efficiency, cyber defence, and IoT security.">
-    <title>Shahwaiz Memon | AI Research, ML Systems & Cybersecurity</title>
+        content="Browse my projects, research and experience like a streaming library.">
+    <title>Shahwaiz Memon | Software Engineering, AI & Secure Systems</title>
     <link rel="icon" type="image/ico" href="assets/img/favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,350 +17,163 @@
         href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@700;800&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.css">
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/stream.css">
 </head>
 
-<body>
-    <div class="scanline" aria-hidden="true"></div>
-    <header class="topbar">
-        <a class="brand" href="#top" aria-label="Shahwaiz Memon home"><span
-                class="brand-mark">SM</span><span>SHAHWAIZ<span class="accent">.AI</span></span></a>
-        <nav class="quick-nav" aria-label="Primary navigation"><a href="#work">01 / WORK</a><a href="#timeline">02 /
-                JOURNEY</a><a href="#research">03 / RESEARCH</a><a href="#stack">04 / STACK</a><a href="#credentials">05
-                / CREDENTIALS</a><a href="#transmit">06 / CONTACT</a></nav>
-        <div class="top-actions"><span class="availability"><i></i> OPEN TO RELOCATION</span><button class="mode-button"
-                id="recruiterMode" type="button"><i class="bi bi-lightning-charge-fill"></i> RECRUITER MODE</button>
+<body class="gate-open">
+    <a class="skip-link" href="#rows">Skip to projects</a>
+
+    <!-- Opening title card -->
+    <div class="intro" id="intro" aria-hidden="true">
+        <div class="intro-mark">SM</div>
+        <p class="intro-name">SHAHWAIZ MEMON</p>
+        <p class="intro-sub">A PORTFOLIO IN SEVEN ROWS</p>
+    </div>
+
+    <!-- Viewer picker -->
+    <section class="gate" id="gate" aria-labelledby="gateTitle">
+        <p class="gate-brand">SHAHWAIZ<span class="accent">.AI</span></p>
+        <h1 id="gateTitle">Who's browsing?</h1>
+        <p class="gate-copy">Pick a view and I'll put the most relevant work first. You can switch at any time.</p>
+        <div class="gate-grid">
+            <button type="button" class="viewer" data-view="recruiter"><span class="viewer-tile t1"><i
+                        class="bi bi-lightning-charge-fill"></i></span><b>Recruiter</b><small>The highlights,
+                    fast</small></button>
+            <button type="button" class="viewer" data-view="software"><span class="viewer-tile t2"><i
+                        class="bi bi-code-slash"></i></span><b>Software Engineering</b><small>Apps, firmware,
+                    systems</small></button>
+            <button type="button" class="viewer" data-view="ai"><span class="viewer-tile t3"><i
+                        class="bi bi-cpu"></i></span><b>AI &amp; Research</b><small>Models, agents,
+                    papers</small></button>
+            <button type="button" class="viewer" data-view="security"><span class="viewer-tile t4"><i
+                        class="bi bi-shield-lock"></i></span><b>Security</b><small>IoT, networks,
+                    defence</small></button>
         </div>
+    </section>
+
+    <header class="nav" id="nav">
+        <a class="brand" href="#top" aria-label="Shahwaiz Memon home"><span class="brand-mark">SM</span><span
+                class="brand-word">SHAHWAIZ<span class="accent">.AI</span></span></a>
+        <nav class="nav-links" aria-label="Primary navigation">
+            <a href="#top">Home</a><a href="#rows">Projects</a><a href="#row-journey">Journey</a><a
+                href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a>
+        </nav>
+        <button type="button" class="view-switch" id="viewSwitch" aria-label="Switch view"><span class="viewer-tile mini"
+                id="viewIcon"><i class="bi bi-person-fill"></i></span><span id="viewName">View</span><i
+                class="bi bi-caret-down-fill"></i></button>
     </header>
+
     <main id="top">
-        <section class="hero section-shell">
-            <div class="hero-copy reveal">
-                <p class="eyebrow"><span class="eyebrow-dot"></span> AI RESEARCHER / SECURE SYSTEMS BUILDER <span
-                        class="eyebrow-line"></span> LVL 05</p>
-                <h1>Building AI that<br><span class="outline-text">earns its compute</span><br>and <span
-                        class="accent">deserves its trust.</span>
-                </h1>
-                <p class="hero-summary">I explore how intelligent systems can become more efficient, reliable, and
-                    secure. From lightweight models and agentic workflows to AI-driven cyber defence, I turn research
-                    questions into measurable experiments and practical systems.</p>
-                <div class="hero-actions"><a class="button button-primary" href="#research">Explore the research <i
-                            class="bi bi-arrow-up-right"></i></a><a class="text-link"
-                        href="mailto:shahwaiz638@gmail.com">Start a conversation <i class="bi bi-arrow-right"></i></a>
+        <!-- Billboard -->
+        <section class="billboard" aria-label="Featured project">
+            <img class="billboard-bg" id="bbImage" src="assets/img/GoMart.png" alt="">
+            <div class="billboard-shade"></div>
+            <div class="billboard-copy">
+                <p class="kicker"><span class="kicker-mark">SM</span> <span id="bbKicker">FEATURED PROJECT</span></p>
+                <h1 id="bbTitle">GoMart Management System</h1>
+                <p class="billboard-meta" id="bbMeta"></p>
+                <p class="billboard-desc" id="bbDesc">Desktop retail management system covering sales, inventory,
+                    customers, suppliers, reporting, and cashier authentication.</p>
+                <div class="billboard-actions">
+                    <a class="btn btn-solid" id="bbOpen" href="https://github.com/shahwaiz638/Mart_Managment_System"
+                        target="_blank" rel="noreferrer"><i class="bi bi-play-fill"></i> Open repository</a>
+                    <button type="button" class="btn btn-ghost" id="bbInfo"><i class="bi bi-info-circle"></i> More
+                        info</button>
                 </div>
             </div>
-            <div class="hero-visual reveal delay-1">
-                <div class="radar-grid"></div>
-                <div class="orbit orbit-one"></div>
-                <div class="orbit orbit-two"></div>
-                <div class="signal signal-one">M.ENG<small>ECE @ UVIC</small></div>
-                <div class="signal signal-two">AI+SEC<small>CURRENT FOCUS</small></div>
-                <div class="avatar-frame"><img src="assets/img/linkedin_dp.jpg" alt="Portrait of Shahwaiz Memon"><span
-                        class="frame-corner corner-a"></span><span class="frame-corner corner-b"></span><span
-                        class="frame-corner corner-c"></span><span class="frame-corner corner-d"></span></div>
-                <div class="hero-tag"><span class="pulse"></span> CURRENT BASE // VICTORIA, BC</div>
+            <div class="billboard-badge"><span class="pulse"></span> M.ENG ECE @ UVIC // VICTORIA, BC</div>
+        </section>
+
+        <!-- Rows are rendered by assets/js/stream.js -->
+        <div class="rows" id="rows">
+            <noscript>
+                <p class="noscript">This page needs JavaScript to show the project rows. You can see every project on <a
+                        href="https://github.com/shahwaiz638">GitHub</a>.</p>
+            </noscript>
+        </div>
+
+        <section class="genres" id="skills" aria-labelledby="skillsTitle">
+            <h2 id="skillsTitle" class="row-title">Browse by skill</h2>
+            <div class="genre-grid">
+                <div class="genre"><h3>Programming</h3><p><b>Python</b><b>C</b><b>C++</b><b>Java</b><b>JavaScript</b><b>C#</b><b>SQL</b><b>MicroPython</b><b>MATLAB</b><b>Bash</b></p></div>
+                <div class="genre"><h3>Software</h3><p><b>Data structures</b><b>OOP</b><b>System design</b><b>REST APIs</b><b>Debugging</b><b>Testing</b><b>CI/CD</b></p></div>
+                <div class="genre"><h3>Apps &amp; devices</h3><p><b>React</b><b>JavaFX</b><b>Android</b><b>FastAPI</b><b>Firebase</b><b>Solidity</b><b>Raspberry Pi Pico W</b><b>MQTT</b></p></div>
+                <div class="genre"><h3>ML systems</h3><p><b>PyTorch</b><b>Transformers</b><b>Training</b><b>Validation</b><b>Benchmarking</b><b>Profiling</b><b>Knowledge distillation</b></p></div>
+                <div class="genre"><h3>Performance</h3><p><b>GPU optimization</b><b>Parallel programming</b><b>Inference optimization</b><b>Execution analysis</b></p></div>
+                <div class="genre"><h3>Developer tools</h3><p><b>Git</b><b>Linux</b><b>GitHub Actions</b><b>MLflow</b><b>Grafana</b><b>AWS</b><b>Azure</b><b>GCP</b></p></div>
             </div>
         </section>
-        <section class="proof-strip interests-strip section-shell" aria-label="Research interests">
-            <div class="proof-item"><span class="interest-pill">MACHINE LEARNING SYSTEMS</span></div>
-            <div class="proof-item"><span class="interest-pill">AI FOR CYBERSECURITY</span></div>
-            <div class="proof-item"><span class="interest-pill">EDGE AI</span></div>
-            <div class="proof-item"><span class="interest-pill">MODEL EFFICIENCY</span></div>
-            <div class="proof-item"><span class="interest-pill">SECURITY & PRIVACY ANALYTICS</span></div>
-        </section>
-        <section id="about" class="about-section section-shell">
-            <div class="section-heading compact">
-                <p class="eyebrow">ABOUT / SYSTEMS PERSPECTIVE</p>
-                <h2>Researching intelligence.<br><span class="accent">Engineering trust.</span></h2>
-            </div>
+
+        <section class="about" id="about" aria-labelledby="aboutTitle">
+            <div class="about-portrait"><img src="assets/img/linkedin_dp.jpg" alt="Portrait of Shahwaiz Memon"></div>
             <div class="about-copy">
-                <p>I am an MEng student in Electrical and Computer Engineering at the University of Victoria and a
-                    published machine learning researcher. My work sits at the intersection of AI research, software
-                    systems, and cybersecurity.</p>
-                <p>Professionally, I have developed production-oriented agentic AI applications, automated workflows,
-                    evaluation pipelines, APIs, and observable cloud systems. Academically, I investigate lightweight
-                    machine learning for resource-constrained deployment and AI-based detection of sensor-spoofing
-                    attacks in connected devices.</p>
-                <p>I am most interested in systems where performance alone is not enough. The model must also be
-                    measurable, reliable, explainable, and resilient outside a controlled environment.</p>
+                <p class="kicker">ABOUT THE CREATOR</p>
+                <h2 id="aboutTitle">Software for people. <span class="accent">Engineered for trust.</span></h2>
+                <p>I am an M.Eng. student in Electrical and Computer Engineering at the University of Victoria, a
+                    software engineer with two years of professional experience, and a published machine learning
+                    researcher. My work sits where software engineering, AI and security meet.</p>
+                <p>I have built applications across the stack: a JavaFX retail management system, a React and Solidity
+                    ordering app with a team of four, an Android app on Firebase, a FastAPI backend with a mobile
+                    client, a C++ network emulator, and C++ and MicroPython firmware for a smart thermostat.</p>
+                <p>I also teach. As a Teaching Assistant for SENG 265 Software Development Methods I lead lab tutorials
+                    and mark group demos. The work I enjoy most is technology that makes a practical difference to the
+                    person using it.</p>
+                <ul class="approach">
+                    <li><b>Start with the person.</b> Turn what people need into clear requirements, then into features
+                        that are simple to use and hard to break.</li>
+                    <li><b>Hardware meets software.</b> Comfortable where code touches sensors, networks and real
+                        devices.</li>
+                    <li><b>Build, test, explain.</b> Small testable pieces, measured results, plain explanations.</li>
+                </ul>
             </div>
         </section>
-        <section class="pathways-section section-shell">
-            <div class="section-heading compact">
-                <p class="eyebrow">TWO PATHWAYS / ONE PERSPECTIVE</p>
-                <h2>Find your <span class="accent">signal.</span></h2>
-            </div>
-            <div class="pathway-grid"><a class="pathway-card" href="#work" data-filter-target="ai"><span
-                        class="pathway-index">01</span>
-                    <h3>AI Research<br>& Engineering</h3>
-                    <p>Model efficiency, multimodal learning, agentic systems, evaluation, benchmarking, and production
-                        deployment.</p><span class="pathway-link">EXPLORE AI WORK <i
-                            class="bi bi-arrow-up-right"></i></span>
-                </a><a class="pathway-card" href="#work" data-filter-target="security"><span
-                        class="pathway-index">02</span>
-                    <h3>Cybersecurity<br>& Intelligent Defence</h3>
-                    <p>ML-based attack detection, IoT security, network defence, digital forensics, and security-aware
-                        AI deployment.</p><span class="pathway-link">EXPLORE SECURITY WORK <i
-                            class="bi bi-arrow-up-right"></i></span>
-                </a></div>
+
+        <section class="stats" aria-label="Results in numbers">
+            <div><strong>96<span>%</span></strong><small>Lower computation cost</small></div>
+            <div><strong>88<span>%</span></strong><small>Lower inference time</small></div>
+            <div><strong>53<span>%</span></strong><small>Faster evaluation pipeline</small></div>
+            <div><strong>01</strong><small>Peer-reviewed IEEE publication</small></div>
+            <div><strong>8.0<span>/9</span></strong><small>Graduate CGPA</small></div>
         </section>
-        <section id="research" class="research-focus-section section-shell">
-            <div class="section-heading compact">
-                <p class="eyebrow">RESEARCH FOCUS</p>
-                <h2>Questions I am <span class="accent">exploring.</span></h2>
+
+        <section class="contact" id="contact" aria-labelledby="contactTitle">
+            <p class="kicker">NEXT EPISODE</p>
+            <h2 id="contactTitle">Building something that has to work for <span class="accent">real people?</span></h2>
+            <p>I am looking for co-op and engineering opportunities in software development, embedded and connected
+                devices, machine learning and security. Open to relocation.</p>
+            <div class="contact-actions">
+                <a class="btn btn-solid" href="mailto:shahwaiz638@gmail.com"><i class="bi bi-envelope-fill"></i> Email
+                    me</a>
+                <a class="btn btn-ghost" href="https://www.linkedin.com/in/shahwaiz-memon" target="_blank"
+                    rel="noreferrer"><i class="bi bi-linkedin"></i> LinkedIn</a>
+                <a class="btn btn-ghost" href="https://github.com/shahwaiz638" target="_blank" rel="noreferrer"><i
+                        class="bi bi-github"></i> GitHub</a>
+                <a class="btn btn-ghost" href="https://scholar.google.com/citations?user=d-_vSHcAAAAJ" target="_blank"
+                    rel="noreferrer"><i class="bi bi-mortarboard-fill"></i> Scholar</a>
             </div>
-            <div class="research-focus-grid">
-                <article><span>01</span>
-                    <h3>Efficient intelligence</h3>
-                    <p>How can models become lighter and faster without sacrificing the capabilities that make them
-                        useful?</p>
-                </article>
-                <article><span>02</span>
-                    <h3>Reliable agents</h3>
-                    <p>How can tool-using AI systems be evaluated, observed, and constrained when failures emerge across
-                        multi-step workflows?</p>
-                </article>
-                <article><span>03</span>
-                    <h3>Intelligent defence</h3>
-                    <p>How can ML detect attacks against connected devices without unacceptable latency or false
-                        positives?</p>
-                </article>
-            </div>
-        </section>
-        <section id="work" class="content-section section-shell">
-            <div class="section-heading">
-                <p class="eyebrow">01 / SELECTED MISSIONS</p>
-                <h2>Proof, not <span class="accent">promises.</span></h2>
-                <p>Three directions I keep returning to: making models smaller, making agents more dependable, and
-                    making intelligent systems useful at the edge.</p>
-            </div>
-            <div class="project-filters" aria-label="Filter projects">
-                <button type="button" class="active" data-project-filter="all">ALL</button>
-                <button type="button" data-project-filter="ai">AI RESEARCH</button>
-                <button type="button" data-project-filter="agentic">AGENTIC AI</button>
-                <button type="button" data-project-filter="security">AI SECURITY</button>
-                <button type="button" data-project-filter="systems">ML SYSTEMS</button>
-                <button type="button" data-project-filter="software">SOFTWARE</button>
-            </div>
-            <div class="project-grid">
-                <article class="project-card featured reveal">
-                    <div class="project-top"><span class="project-index">01</span><span class="project-status"><i></i>
-                            ACTIVE RESEARCH</span></div>
-                    <div class="project-visual battery-visual"><span class="visual-label">SOH / RUL</span>
-                        <div class="battery-chart"><i></i><i></i><i></i><i></i><i></i><i></i></div><span
-                            class="visual-axis">COMPUTE CONSTRAINTS // 2026</span>
-                    </div>
-                    <div class="project-body">
-                        <p class="project-type">M.ENG PROJECT / UNIVERSITY OF VICTORIA</p>
-                        <h3>Battery Systems<br>Optimization</h3>
-                        <p>Lightweight ML approaches for battery state-of-health and remaining-useful-life prediction,
-                            benchmarked for accuracy, latency, and deployment feasibility.</p>
-                        <div class="tag-row"><span>PYTORCH</span><span>MATLAB</span><span>SCIKIT-LEARN</span></div>
-                    </div>
-                </article>
-                <article class="project-card reveal delay-1">
-                    <div class="project-top"><span class="project-index">02</span><span class="project-status"><i></i>
-                            FIELD TESTING</span></div>
-                    <div class="project-visual sensor-visual"><span class="visual-label">LIVE / SENSOR_07</span>
-                        <div class="signal-wave"></div><span class="visual-axis">RASPBERRY PI // TON_IOT</span>
-                    </div>
-                    <div class="project-body">
-                        <p class="project-type">DIRECTED STUDIES / UVIC</p>
-                        <h3>Trust the<br>Signal?</h3>
-                        <p>Detecting and predicting sensor-spoofing attacks on a smart thermostat with resource-aware
-                            classifiers.</p>
-                        <div class="tag-row"><span>PYTHON</span><span>SECURITY</span><span>EDGE ML</span></div>
-                    </div>
-                </article>
-                <article class="project-card reveal delay-2">
-                    <div class="project-top"><span class="project-index">03</span><span class="project-status"><i></i>
-                            PUBLISHED</span></div>
-                    <div class="project-visual caption-visual"><span class="visual-label">CAPTIONCRAFT // ECO-LLM</span>
-                        <div class="caption-box"><span>IMAGE</span><i
-                                class="bi bi-arrow-right"></i><span>DESCRIPTION</span></div><span
-                            class="visual-axis">KNOWLEDGE DISTILLATION // IEEE 2024</span>
-                    </div>
-                    <div class="project-body">
-                        <p class="project-type">RESEARCH / DATA-INSIGHT LAB</p>
-                        <h3>Small model.<br>Big signal.</h3>
-                        <p>Built EcoLLM-Mini through knowledge distillation and profiling, then published the
-                            results at IEEE AIBThings 2024.</p>
-                        <div class="tag-row"><span>BLIP</span><span>LLAMA 2</span><span>PYTORCH</span></div>
-                    </div>
-                </article>
-            </div>
-        </section>
-        <section id="timeline" class="timeline-section section-shell">
-            <div class="section-heading compact">
-                <p class="eyebrow">02 / PLAYER HISTORY</p>
-                <h2>The route <span class="outline-text">so far.</span></h2>
-            </div>
-            <div class="timeline">
-                <div class="timeline-item current">
-                    <div class="timeline-date">JAN 2026<br>— NOW</div>
-                    <div class="timeline-node"></div>
-                    <div>
-                        <p class="timeline-kicker">UNIVERSITY OF VICTORIA <span>// VICTORIA, CANADA</span></p>
-                        <h3>M.Eng. Electrical & Computer Engineering</h3>
-                        <p>Researching efficient ML for battery health and resilient IoT systems. Also a Teaching
-                            Assistant for pattern recognition, blockchain, and software engineering.</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-date">JUN 2024<br>— APR 2026</div>
-                    <div class="timeline-node"></div>
-                    <div>
-                        <p class="timeline-kicker">SCALA TEAMS LLC <span>// ISLAMABAD, PAKISTAN</span></p>
-                        <h3>Junior Machine Learning Engineer</h3>
-                        <p>Production LLM and multi-agent systems with RAG, tools, structured data, evaluation, and
-                            observability. Parallelized Python and SQL benchmarks to reduce evaluation time by 53%.</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-date">AUG 2023<br>— MAY 2024</div>
-                    <div class="timeline-node"></div>
-                    <div>
-                        <p class="timeline-kicker">DATA-INSIGHT LAB <span>// ISLAMABAD, PAKISTAN</span></p>
-                        <h3>Research Assistant Intern</h3>
-                        <p>Published IEEE research on knowledge distillation and efficient image-to-description models.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <section id="impact" class="impact-section section-shell">
-            <div class="impact-item"><strong>88<span>%</span></strong><small>LOWER COMPUTE<br>REQUIREMENTS</small></div>
-            <div class="impact-item"><strong>92<span>%</span></strong><small>FASTER MODEL<br>INFERENCE</small></div>
-            <div class="impact-item"><strong>53<span>%</span></strong><small>FASTER EVALUATION<br>PIPELINE</small></div>
-            <div class="impact-item"><strong>01</strong><small>PEER-REVIEWED<br>IEEE PUBLICATION</small></div>
-            <div class="impact-item"><strong>8.0<span>/9</span></strong><small>GRADUATE<br>CGPA</small></div>
-        </section>
-        <section id="publication" class="publication-section section-shell">
-            <div class="publication-card">
-                <div>
-                    <p class="eyebrow">PUBLISHED RESEARCH / 2024</p>
-                    <h2>A Light-Weight Image to Description Model Using <span class="accent">Knowledge
-                            Distillation.</span></h2>
-                    <p>Developed a resource-efficient multimodal model for image-to-description generation, reducing
-                        computational requirements by 88% and improving inference speed by 92%.</p>
-                </div>
-                <div class="publication-meta"><span>IEEE AIBThings 2024</span><a
-                        href="https://github.com/shahwaiz638/caption_craft" target="_blank" rel="noreferrer">VIEW
-                        PROJECT <i class="bi bi-arrow-up-right"></i></a></div>
-            </div>
-        </section>
-        <section id="stack" class="stack-section section-shell">
-            <div class="stack-copy">
-                <p class="eyebrow">03 / LOADOUT</p>
-                <h2>The tools<br>behind the <span class="accent">signal.</span></h2>
-                <p>Curious enough to explore, rigorous enough to measure. My default toolkit spans research, production
-                    systems, and the space between them.</p>
-                <div class="contact-links"><a href="mailto:shahwaiz638@gmail.com"><i class="bi bi-envelope"></i>
-                        EMAIL</a><a href="https://www.linkedin.com/in/shahwaiz-memon" target="_blank"
-                        rel="noreferrer"><i class="bi bi-linkedin"></i> LINKEDIN</a><a
-                        href="https://github.com/shahwaiz638" target="_blank" rel="noreferrer"><i
-                            class="bi bi-github"></i> GITHUB</a></div>
-            </div>
-            <div class="skill-console">
-                <div class="console-header"><span>SKILLS.JSON</span><span>READ_ONLY</span></div>
-                <div class="skill-row"><span class="skill-num">01</span><span class="skill-name">PROGRAMMING</span>
-                    <div class="skill-tags">
-                        <b>PYTHON</b><b>C</b><b>C++</b><b>JAVA</b><b>C#</b><b>SQL</b><b>MATLAB</b><b>BASH</b>
-                    </div>
-                </div>
-                <div class="skill-row"><span class="skill-num">02</span><span class="skill-name">SOFTWARE</span>
-                    <div class="skill-tags"><b>DATA STRUCTURES</b><b>OOP</b><b>REST
-                            APIs</b><b>DEBUGGING</b><b>TESTING</b><b>CI/CD</b>
-                    </div>
-                </div>
-                <div class="skill-row"><span class="skill-num">03</span><span class="skill-name">ML SYSTEMS</span>
-                    <div class="skill-tags"><b>PYTORCH</b><b>TRANSFORMERS</b><b>MODEL
-                            BRING-UP</b><b>TRAINING</b><b>VALIDATION</b><b>BENCHMARKING</b><b>PROFILING</b><b>KNOWLEDGE
-                            DISTILLATION</b></div>
-                </div>
-                <div class="skill-row"><span class="skill-num">04</span><span class="skill-name">PERFORMANCE</span>
-                    <div class="skill-tags"><b>GPU OPTIMIZATION</b><b>PARALLEL PROGRAMMING</b><b>INFERENCE
-                            OPTIMIZATION</b><b>EXECUTION ANALYSIS</b></div>
-                </div>
-                <div class="skill-row"><span class="skill-num">05</span><span class="skill-name">DEVELOPER TOOLS</span>
-                    <div class="skill-tags"><b>GIT</b><b>LINUX</b><b>GITHUB
-                            ACTIONS</b><b>MLFLOW</b><b>GRAFANA</b><b>AWS</b><b>AZURE</b><b>GCP</b></div>
-                </div>
-                <div class="console-footer"><span><i></i> ALL SYSTEMS NOMINAL</span><span>05 / 05</span></div>
-            </div>
-        </section>
-        <section id="credentials" class="credentials-section section-shell">
-            <div class="section-heading compact">
-                <p class="eyebrow">04 / CREDENTIALS</p>
-                <h2>Proof of <span class="accent">practice.</span></h2>
-                <p>Verified courses and certifications across cloud, data engineering, deep learning, and reinforcement
-                    learning.</p>
-            </div>
-            <div class="credential-grid">
-                <a class="credential-card" href="https://coursera.org/share/182d3b58bdf3de32404c46eb646efd61"
-                    target="_blank" rel="noreferrer"><img src="assets/img/NeuralNets.png"
-                        alt="Neural Networks and Deep Learning certificate"><span>Neural Networks and Deep
-                        Learning</span><small>DeepLearning.AI / Coursera <i
-                            class="bi bi-box-arrow-up-right"></i></small></a>
-                <a class="credential-card"
-                    href="https://udemy-certificate.s3.amazonaws.com/image/UC-6504157d-03e1-4bdd-a5b2-ccfe8731a8e4.jpg"
-                    target="_blank" rel="noreferrer"><img src="assets/img/RLHF.jpg"
-                        alt="Reinforcement Learning certificate"><span>RLHF: AI in Python</span><small>Udemy <i
-                            class="bi bi-box-arrow-up-right"></i></small></a>
-                <a class="credential-card"
-                    href="https://learn.microsoft.com/en-us/users/shahwaizmemon-3116/credentials/e91dad24ae69baa5"
-                    target="_blank" rel="noreferrer"><img src="assets/img/AZ-400-Microsoft.jpg"
-                        alt="Microsoft Azure Fundamentals certificate"><span>Microsoft Azure
-                        Fundamentals</span><small>Microsoft <i class="bi bi-box-arrow-up-right"></i></small></a>
-                <a class="credential-card"
-                    href="https://www.credly.com/badges/b5031ff3-8df5-4256-bf9e-b521e1b79f35/linked_in_profile"
-                    target="_blank" rel="noreferrer"><img src="assets/img/AWS.png"
-                        alt="AWS Academy Cloud Foundations badge"><span>AWS Cloud Foundations</span><small>AWS Academy /
-                        Credly <i class="bi bi-box-arrow-up-right"></i></small></a>
-                <a class="credential-card" href="https://coursera.org/share/dd584d8a7fc94298754ffe1f8dd8b6ac"
-                    target="_blank" rel="noreferrer"><img src="assets/img/data_engineering.png"
-                        alt="Microsoft Azure Data Engineering certificate"><span>Azure Data
-                        Engineering</span><small>Microsoft / Coursera <i
-                            class="bi bi-box-arrow-up-right"></i></small></a>
-                <a class="credential-card" href="https://www.coursera.org/account/accomplishments/verify/4J4BPNGDA8U9"
-                    target="_blank" rel="noreferrer"><img src="assets/img/Intro_html.png"
-                        alt="Introduction to HTML5 certificate"><span>Introduction to HTML5</span><small>University of
-                        Michigan / Coursera <i class="bi bi-box-arrow-up-right"></i></small></a>
-            </div>
-        </section>
-        <section id="transmit" class="transmit-section section-shell">
-            <div class="section-heading compact">
-                <p class="eyebrow">05 / TRANSMIT</p>
-                <h2>Send a <span class="accent">signal.</span></h2>
-            </div>
-            <form class="transmit-console" id="contactForm">
-                <div class="console-header"><span>MESSAGE.COMPOSE</span><span>ENCRYPTED</span></div>
-                <div class="transmit-grid">
-                    <label class="transmit-field"><span>NAME</span><input type="text" name="name" required
-                            placeholder="Jane Doe"></label>
-                    <label class="transmit-field"><span>EMAIL</span><input type="email" name="email" required
-                            placeholder="jane@company.com"></label>
-                </div>
-                <label class="transmit-field full"><span>MESSAGE</span><textarea name="message" rows="5" required
-                        placeholder="What are you building?"></textarea></label>
-                <div class="transmit-footer">
-                    <button type="submit" class="button button-primary">Transmit <i
-                            class="bi bi-arrow-up-right"></i></button>
-                    <span class="transmit-status" id="transmitStatus"></span>
-                </div>
-            </form>
-        </section>
-        <section class="closing section-shell">
-            <p class="eyebrow">END OF TRANSMISSION</p>
-            <h2>Working on AI that<br>must perform and <span class="accent">be trusted?</span></h2>
-            <p class="closing-copy">I am interested in research and engineering opportunities across machine learning,
-                agentic AI, ML systems, cybersecurity, and intelligent connected devices.</p><a
-                class="button button-primary" href="#transmit">Start a conversation <i
-                    class="bi bi-arrow-up-right"></i></a>
         </section>
     </main>
-    <footer class="footer section-shell"><span>SHAHWAIZ<span class="accent">.AI</span> © 2026</span><span>DESIGNED FOR
-            CURIOSITY / BUILT FOR CLARITY</span><a href="#top">BACK TO TOP <i class="bi bi-arrow-up"></i></a></footer>
-    <script src="assets/js/main.js"></script>
+
+    <footer class="footer"><span>SHAHWAIZ<span class="accent">.AI</span> © 2026</span><span>Victoria, BC</span><a
+            href="#top">Back to top <i class="bi bi-arrow-up"></i></a></footer>
+
+    <dialog class="detail" id="detail" aria-labelledby="detailTitle">
+        <button type="button" class="detail-close" id="detailClose" aria-label="Close"><i class="bi bi-x-lg"></i></button>
+        <div class="detail-hero"><img id="detailImage" src="" alt="">
+            <div class="detail-shade"></div>
+            <div class="detail-head">
+                <p class="kicker" id="detailType"></p>
+                <h2 id="detailTitle"></h2>
+                <div class="detail-actions" id="detailActions"></div>
+            </div>
+        </div>
+        <div class="detail-body">
+            <div class="detail-main" id="detailMain"></div>
+            <aside class="detail-side" id="detailSide"></aside>
+        </div>
+    </dialog>
+
+    <script src="assets/js/stream.js"></script>
 </body>
 
 </html>
